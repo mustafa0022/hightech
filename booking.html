@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HighTech - Book a Consultation</title>
+    <meta name="description"
+        content="Schedule a consultation with HighTech's enterprise engineering team to discuss your project requirements.">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .booking-page-hero {
+            min-height: 40vh;
+            padding-top: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .booking-section {
+            padding: 2rem 0 8rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .booking-container {
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .booking-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 4rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .booking-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--accent-purple));
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .form-header h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+
+        .form-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .booking-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #e2e8f0;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            color: #fff;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 210, 255, 0.15);
+            background: rgba(15, 23, 42, 0.8);
+        }
+
+        /* Specific styling for date/time selectors to look good in dark mode */
+        .form-group input[type="date"]::-webkit-calendar-picker-indicator,
+        .form-group input[type="time"]::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+            cursor: pointer;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            grid-column: 1 / -1;
+            padding: 1.2rem;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            width: 100%;
+            cursor: pointer;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(90deg, var(--primary), var(--accent-purple));
+            color: white;
+            font-weight: 700;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px rgba(0, 210, 255, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .booking-form {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-card {
+                padding: 2.5rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Dynamic Background -->
+    <div class="bg-abstract">
+        <div class="cursor-glow" id="cursorGlow"></div>
+        <div class="glow blob-1"></div>
+        <div class="glow blob-2"></div>
+        <div class="glow blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 20 L20 80 M80 20 L80 80 M20 50 L80 50" stroke="url(#paint0_linear)" stroke-width="12"
+                        stroke-linecap="round" />
+                    <circle cx="20" cy="20" r="10" fill="#00D2FF" />
+                    <circle cx="80" cy="80" r="10" fill="#3A7BD5" />
+                    <circle cx="50" cy="50" r="8" fill="#FFF" />
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="20" y1="20" x2="80" y2="80"
+                            gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#00D2FF" />
+                            <stop offset="1" stop-color="#3A7BD5" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">HighTech</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="index.html#estimator">Cost Estimator</a></li>
+                <li><a href="index.html#reviews">Reviews</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+            </ul>
+            <a href="booking.html" class="btn btn-primary nav-cta">Get Started</a>
+
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Hero Section -->
+    <header class="booking-page-hero">
+        <div class="container center-aligned">
+            <h1 class="reveal">
+                Let's Discuss Your <span class="text-gradient">Project</span>
+            </h1>
+            <p class="reveal up" style="text-align: center; max-width: 600px; font-size: 1.2rem;">
+                Schedule a direct consultation with our lead engineers to map out your digital transformation.
+            </p>
+        </div>
+    </header>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section container">
+        <div class="booking-container reveal up">
+            <div class="booking-card">
+                <div class="form-header">
+                    <h2>Book a Discovery Call</h2>
+                    <p>Select an available date and we'll reach out to confirm your timezone.</p>
+                </div>
+
+                <form class="booking-form" onsubmit="event.preventDefault(); alert('Request Submitted successfully!');">
+
+                    <div class="form-group full-width">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Work Email</label>
+                        <input type="email" id="email" placeholder="john@company.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Contact Number</label>
+                        <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Preferred Time</label>
+                        <input type="time" id="time" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="topic">Project Context (Optional)</label>
+                        <textarea id="topic"
+                            placeholder="Briefly describe what you're looking to build or automate..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn"><i class="fas fa-calendar-check"
+                            style="margin-right: 8px;"></i> Request Consultation</button>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <svg width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 20 L20 80 M80 20 L80 80 M20 50 L80 50" stroke="#00D2FF" stroke-width="12"
+                            stroke-linecap="round" />
+                    </svg>
+                    <span class="logo-text">HighTech</span>
+                </div>
+                <p>Pioneering the future of software, AI, and enterprise automation.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="blogs.html">Blog</a></li>
+                        <li><a href="booking.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">AI Agents</a></li>
+                        <li><a href="services.html">Automation</a></li>
+                        <li><a href="services.html">Web Dev</a></li>
+                        <li><a href="services.html">App Dev</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                        <li><a href="legal.html#terms">Terms of Service</a></li>
+                        <li><a href="legal.html#cookies">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HighTech. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

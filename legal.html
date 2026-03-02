@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HighTech - Legal Documents</title>
+    <meta name="description" content="Read the Privacy Policy, Terms of Service, and Cookie Policy for HighTech.">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .legal-page-hero {
+            min-height: 35vh;
+            padding-top: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .legal-content-section {
+            padding: 2rem 0 8rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .legal-container {
+            width: 100%;
+            max-width: 900px;
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 4rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .legal-nav {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .legal-nav a {
+            padding: 0.8rem 1.5rem;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .legal-nav a:hover {
+            background: rgba(0, 210, 255, 0.1);
+            color: #fff;
+            border-color: var(--primary);
+        }
+
+        .legal-section {
+            margin-bottom: 4rem;
+            scroll-margin-top: 100px;
+        }
+
+        .legal-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .legal-section h2 {
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .legal-section h3 {
+            font-size: 1.3rem;
+            color: #e2e8f0;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .legal-section p,
+        .legal-section ul {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 1.2rem;
+        }
+
+        .legal-section ul {
+            padding-left: 20px;
+        }
+
+        .legal-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .last-updated {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .legal-container {
+                padding: 2.5rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Dynamic Background -->
+    <div class="bg-abstract">
+        <div class="cursor-glow" id="cursorGlow"></div>
+        <div class="glow blob-1"></div>
+        <div class="glow blob-2"></div>
+        <div class="glow blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 20 L20 80 M80 20 L80 80 M20 50 L80 50" stroke="url(#paint0_linear)" stroke-width="12"
+                        stroke-linecap="round" />
+                    <circle cx="20" cy="20" r="10" fill="#00D2FF" />
+                    <circle cx="80" cy="80" r="10" fill="#3A7BD5" />
+                    <circle cx="50" cy="50" r="8" fill="#FFF" />
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="20" y1="20" x2="80" y2="80"
+                            gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#00D2FF" />
+                            <stop offset="1" stop-color="#3A7BD5" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">HighTech</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="index.html#estimator">Cost Estimator</a></li>
+                <li><a href="index.html#reviews">Reviews</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+            </ul>
+            <a href="booking.html" class="btn btn-primary nav-cta">Get Started</a>
+
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Legal Hero Section -->
+    <header class="legal-page-hero">
+        <div class="container center-aligned">
+            <h1 class="reveal">
+                Legal <span class="text-gradient">Documents</span>
+            </h1>
+            <p class="reveal up" style="text-align: center; max-width: 600px; font-size: 1.2rem;">
+                Our commitments to your privacy, security, and fair use.
+            </p>
+        </div>
+    </header>
+
+    <!-- Legal Content Section -->
+    <section class="legal-content-section container">
+        <div class="legal-container reveal up">
+
+            <div class="legal-nav">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#cookies">Cookie Policy</a>
+            </div>
+
+            <!-- Privacy Policy -->
+            <div id="privacy" class="legal-section">
+                <h2>Privacy Policy</h2>
+                <span class="last-updated">Last Updated: February 26, 2026</span>
+
+                <p>HighTech ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy outlines
+                    our practices regarding the collection, use, and disclosure of information that you may provide via
+                    our website and services.</p>
+
+                <h3>Information Collection</h3>
+                <p>We collect information that you voluntarily provide to us when you express an interest in obtaining
+                    information about us or our products via our consultation forms. The personal information that we
+                    collect depends on the context of your interactions with us, and may include:</p>
+                <ul>
+                    <li>Names</li>
+                    <li>Phone Numbers</li>
+                    <li>Email Addresses</li>
+                    <li>Business Information</li>
+                </ul>
+
+                <h3>How We Use Your Information</h3>
+                <p>We use the information we collect or receive to:</p>
+                <ul>
+                    <li>Facilitate account creation and logon processes.</li>
+                    <li>Send administrative information to you.</li>
+                    <li>Fulfill and manage your orders and projects securely.</li>
+                    <li>Post testimonials and enterprise case studies (only with prior consent).</li>
+                </ul>
+
+                <h3>Data Security</h3>
+                <p>We implement a variety of top-tier security measures, including fully encrypted PostgreSQL databases
+                    and TLS-secured connections, to maintain the safety of your personal information when you enter,
+                    submit, or access your personal information.</p>
+            </div>
+
+            <!-- Terms of Service -->
+            <div id="terms" class="legal-section">
+                <h2>Terms of Service</h2>
+                <span class="last-updated">Last Updated: February 26, 2026</span>
+
+                <p>By accessing or using HighTech's website, bespoke software, or AI services, you agree to be bound by
+                    these Terms of Service. If you do not agree, do not use our services.</p>
+
+                <h3>1. Use Licenses</h3>
+                <p>Permission is granted to temporarily download one copy of the materials (information or software) on
+                    HighTech's website strictly for personal, non-commercial transitory viewing only. You may not:</p>
+                <ul>
+                    <li>Modify or copy the materials;</li>
+                    <li>Use the materials for any commercial purpose, or for any public display;</li>
+                    <li>Attempt to decompile or reverse engineer any software contained on the website;</li>
+                    <li>Transfer the materials to another person or "mirror" the materials on any other server.</li>
+                </ul>
+
+                <h3>2. Service Delivery</h3>
+                <p>For bespoke Engineering and AI integration services, distinct Service Level Agreements (SLAs) will be
+                    drafted describing exactly what will be built, milestones, and costs. These master agreements
+                    supersede the generalized website terms.</p>
+
+                <h3>3. Limitations</h3>
+                <p>In no event shall HighTech or its suppliers be liable for any damages (including, without limitation,
+                    damages for loss of data or profit, or due to business interruption) arising out of the use or
+                    inability to use the software systems we provide.</p>
+            </div>
+
+            <!-- Cookie Policy -->
+            <div id="cookies" class="legal-section">
+                <h2>Cookie Policy</h2>
+                <span class="last-updated">Last Updated: February 26, 2026</span>
+
+                <p>Our website uses "cookies" to help personalize your online experience. A cookie is a text file that
+                    is placed on your hard disk by a web page server. Cookies cannot be used to run programs or deliver
+                    viruses to your computer.</p>
+
+                <h3>Why We Use Cookies</h3>
+                <p>We use first-party and third-party cookies for several reasons:</p>
+                <ul>
+                    <li><strong>Essential Cookies:</strong> Some cookies are strictly necessary for technical reasons in
+                        order for our Websites to operate.</li>
+                    <li><strong>Performance and Analytics:</strong> We use cookies to track analytics, like how long
+                        users hover in certain sections, allowing us to restructure the site for maximum UX.</li>
+                    <li><strong>Preferences:</strong> To remember your site preferences, like the dark-mode bias.</li>
+                </ul>
+
+                <h3>How You Can Control Cookies</h3>
+                <p>You can set or amend your web browser controls to accept or refuse cookies. If you choose to reject
+                    cookies, you may still use our website though your access to some functionality and areas of our
+                    website may be restricted.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <svg width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 20 L20 80 M80 20 L80 80 M20 50 L80 50" stroke="#00D2FF" stroke-width="12"
+                            stroke-linecap="round" />
+                    </svg>
+                    <span class="logo-text">HighTech</span>
+                </div>
+                <p>Pioneering the future of software, AI, and enterprise automation.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="booking.html">About Us</a></li>
+                        <li><a href="booking.html">Careers</a></li>
+                        <li><a href="blogs.html">Blog</a></li>
+                        <li><a href="booking.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">AI Agents</a></li>
+                        <li><a href="services.html">Automation</a></li>
+                        <li><a href="services.html">Web Dev</a></li>
+                        <li><a href="services.html">App Dev</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                        <li><a href="legal.html#terms">Terms of Service</a></li>
+                        <li><a href="legal.html#cookies">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HighTech. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HighTech - AI & Software Solutions</title>
+    <meta name="description"
+        content="HighTech provides state-of-the-art AI agents, automation systems, management systems, web development, and app development.">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Dynamic Background -->
+    <div class="bg-abstract">
+        <div class="cursor-glow" id="cursorGlow"></div>
+        <div class="glow blob-1"></div>
+        <div class="glow blob-2"></div>
+        <div class="glow blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Stylized H Logo representing tech/nodes -->
+                    <path d="M20 20 L20 80 M80 20 L80 80 M20 50 L80 50" stroke="url(#paint0_linear)" stroke-width="12"
+                        stroke-linecap="round" />
+                    <circle cx="20" cy="20" r="10" fill="#00D2FF" />
+                    <circle cx="80" cy="80" r="10" fill="#3A7BD5" />
+                    <circle cx="50" cy="50" r="8" fill="#FFF" />
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="20" y1="20" x2="80" y2="80"
+                            gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#00D2FF" />
+                            <stop offset="1" stop-color="#3A7BD5" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">HighTech</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="#estimator">Cost Estimator</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+            </ul>
+            <a href="booking.html" class="btn btn-primary nav-cta">Get Started</a>
+
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <canvas id="networkCanvas"></canvas>
+        <div class="container hero-container">
+            <div class="hero-content reveal center-aligned">
+                <div class="badge"><i class="fas fa-bolt" style="color: var(--primary);"></i> Your AI Enablement Partner
+                </div>
+                <h1>
+                    Empowering the Future with<br>
+                    <span class="text-gradient">Automated Intelligence</span>
+                </h1>
+                <p>We build cutting-edge AI agents, robust management systems, and premium mobile & web
+                    applications<br>tailored for your enterprise.</p>
+                <div class="hero-buttons">
+                    <a href="booking.html" class="btn btn-cyan">Book a Call <i class="fas fa-arrow-right"></i></a>
+                    <a href="#services" class="btn btn-outline">Explore Services <i class="fas fa-th-large"></i></a>
+                </div>
+            </div>
+        </div>
+        </div>
+        <a href="#services" class="hero-scroll-down text-gradient">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container container-center">
+            <div class="section-title reveal">
+                <h2>Our Premium <span>Services</span></h2>
+                <p>Comprehensive technical solutions designed to scale your business.</p>
+            </div>
+
+            <div class="carousel-nav">
+                <button class="carousel-btn carousel-btn-prev" id="btnPrev" aria-label="Previous service">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="services-carousel-container">
+                    <div class="services-carousel-track" id="servicesTrack">
+                        <!-- Service 1 -->
+                        <div class="service-card glass-card">
+                            <div class="icon-wrapper"><i class="fas fa-robot"></i></div>
+                            <h3>AI Agents</h3>
+                            <p>Intelligent, autonomous agents capable of handling customer support, data analysis, and
+                                complex
+                                decision-making.</p>
+                        </div>
+                        <!-- Service 2 -->
+                        <div class="service-card glass-card">
+                            <div class="icon-wrapper"><i class="fas fa-cogs"></i></div>
+                            <h3>Automation Systems</h3>
+                            <p>Streamline your workflows. We build bespoke automation pipelines that eliminate
+                                repetitive
+                                tasks
+                                and reduce costs.</p>
+                        </div>
+                        <!-- Service 3 -->
+                        <div class="service-card glass-card">
+                            <div class="icon-wrapper"><i class="fas fa-network-wired"></i></div>
+                            <h3>Management Systems</h3>
+                            <p>Custom CRM, ERP, and internal management tools integrated seamlessly to give you complete
+                                operational control.</p>
+                        </div>
+                        <!-- Service 4 -->
+                        <div class="service-card glass-card">
+                            <div class="icon-wrapper"><i class="fas fa-laptop-code"></i></div>
+                            <h3>Web Development</h3>
+                            <p>Stunning, highly-responsive, and performant web applications built with modern frameworks
+                                and
+                                eye-catching aesthetics.</p>
+                        </div>
+                        <!-- Service 5 -->
+                        <div class="service-card glass-card">
+                            <div class="icon-wrapper"><i class="fas fa-mobile-alt"></i></div>
+                            <h3>App Development</h3>
+                            <p>Native and cross-platform mobile experiences that engage users and deliver your product
+                                directly
+                                to their hands.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn carousel-btn-next" id="btnNext" aria-label="Next service">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cost Estimator Section -->
+    <section class="estimator" id="estimator">
+        <div class="container">
+            <div class="estimator-layout reveal">
+                <div class="estimator-text">
+                    <h2>Interactive <span>Cost Estimator</span></h2>
+                    <p>Get an instant approximation of what your dream project might cost. Adjust the sliders based on
+                        your specific needs.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> Transparent Pricing</li>
+                        <li><i class="fas fa-check-circle"></i> Scalable Solutions</li>
+                        <li><i class="fas fa-check-circle"></i> No Hidden Fees</li>
+                    </ul>
+                </div>
+
+                <div class="estimator-tool glass-card">
+
+                    <div class="form-group">
+                        <label for="serviceType">Select Primary Service</label>
+                        <select id="serviceType" class="custom-select">
+                            <option value="1">Web Development</option>
+                            <option value="1.5">App Development</option>
+                            <option value="2">AI Agents Integration</option>
+                            <option value="1.8">Automation & Management Systems</option>
+                            <option value="2.5">Full Stack Enterprise Suite</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group slider-group">
+                        <div class="slider-header">
+                            <label for="complexity">Project Complexity</label>
+                            <span id="complexityLabel">Medium</span>
+                        </div>
+                        <input type="range" id="complexity" min="1" max="4" value="2" step="1" class="custom-slider">
+                        <div class="slider-ticks">
+                            <span>Basic</span>
+                            <span>Medium</span>
+                            <span>Complex</span>
+                            <span>Enterprise</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group slider-group">
+                        <div class="slider-header">
+                            <label for="timeline">Timeline Urgency</label>
+                            <span id="timelineLabel">Standard (2-3 Months)</span>
+                        </div>
+                        <input type="range" id="timeline" min="1" max="3" value="2" step="1" class="custom-slider">
+                        <div class="slider-ticks">
+                            <span>Relaxed</span>
+                            <span>Standard</span>
+                            <span>Urgent</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group slider-group">
+                        <div class="slider-header">
+                            <label for="features">Number of Key Features</label>
+                            <span id="featuresLabel">5</span>
+                        </div>
+                        <input type="range" id="features" min="1" max="20" value="5"
+                            class="custom-slider custom-slider-purple">
+                    </div>
+
+                    <div class="estimate-result">
+                        <div class="result-label">Estimated Cost Range</div>
+                        <div class="result-value" id="totalCost">$12,500 - $18,000</div>
+                        <div class="result-note">*This is a rough estimate. Contact us for a detailed proposal.</div>
+                    </div>
+
+                    <button class="btn btn-primary btn-full">Request Formal Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container container-center">
+            <div class="section-title reveal">
+                <h2>Client <span>Success Stories</span></h2>
+                <p>Don't just take our word for it. Here's what our partners say.</p>
+            </div>
+
+            <div class="reviews-marquee-container">
+                <div class="reviews-grid">
+                    <div class="review-card glass-card reveal up">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review-text">"HighTech revolutionized our customer service by implementing an AI agent
+                            that handled 80% of our inquiries seamlessly. A true game-changer!"</p>
+                        <div class="reviewer">
+                            <img src="https://i.pravatar.cc/100?img=68" alt="Sarah J.">
+                            <div class="reviewer-info">
+                                <h4>Sarah Jenkins</h4>
+                                <span>CTO, NovaCorp</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card reveal up" style="transition-delay: 0.1s;">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review-text">"The automation system they built for our logistics department saved us
+                            hundreds of man-hours per month. Incredibly fast turnaround and stellar UI."</p>
+                        <div class="reviewer">
+                            <img src="https://i.pravatar.cc/100?img=33" alt="David M.">
+                            <div class="reviewer-info">
+                                <h4>David Miller</h4>
+                                <span>Operations Lead, LogiTech</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card reveal up" style="transition-delay: 0.2s;">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review-text">"Our new management system and web application are stunning. The team at
+                            HighTech really understands modern design and robust architecture."</p>
+                        <div class="reviewer">
+                            <img src="https://i.pravatar.cc/100?img=47" alt="Elena V.">
+                            <div class="reviewer-info">
+                                <h4>Elena Vance</h4>
+                                <span>Founder, StartUp Inc</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Duplicated for continuous marquee scroll -->
+                    <div class="review-card glass-card reveal up">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review-text">"HighTech revolutionized our customer service by implementing an AI agent
+                            that handled 80% of our inquiries seamlessly. A true game-changer!"</p>
+                        <div class="reviewer">
+                            <img src="https://i.pravatar.cc/100?img=68" alt="Sarah J.">
+                            <div class="reviewer-info">
+                                <h4>Sarah Jenkins</h4>
+                                <span>CTO, NovaCorp</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card reveal up" style="transition-delay: 0.1s;">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review-text">"The automation system they built for our logistics department saved us
+                            hundreds of man-hours per month. Incredibly fast turnaround and stellar UI."</p>
+                        <div class="reviewer">
+                            <img src="https://i.pravatar.cc/100?img=33" alt="David M.">
+                            <div class="reviewer-info">
+                                <h4>David Miller</h4>
+                                <span>Operations Lead, LogiTech</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card reveal up" style="transition-delay: 0.2s;">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review-text">"Our new management system and web application are stunning. The team at
+                            HighTech really understands modern design and robust architecture."</p>
+                        <div class="reviewer">
+                            <img src="https://i.pravatar.cc/100?img=47" alt="Elena V.">
+                            <div class="reviewer-info">
+                                <h4>Elena Vance</h4>
+                                <span>Founder, StartUp Inc</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <svg width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 20 L20 80 M80 20 L80 80 M20 50 L80 50" stroke="#00D2FF" stroke-width="12"
+                            stroke-linecap="round" />
+                    </svg>
+                    <span class="logo-text">HighTech</span>
+                </div>
+                <p>Pioneering the future of software, AI, and enterprise automation.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="booking.html">About Us</a></li>
+                        <li><a href="booking.html">Careers</a></li>
+                        <li><a href="blogs.html">Blog</a></li>
+                        <li><a href="booking.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">AI Agents</a></li>
+                        <li><a href="services.html">Automation</a></li>
+                        <li><a href="services.html">Web Dev</a></li>
+                        <li><a href="services.html">App Dev</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                        <li><a href="legal.html#terms">Terms of Service</a></li>
+                        <li><a href="legal.html#cookies">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HighTech. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

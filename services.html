@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HighTech - Our Services</title>
+    <meta name="description"
+        content="HighTech provides state-of-the-art AI agents, automation systems, management systems, web development, and app development.">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .services-page-hero {
+            min-height: 50vh;
+            padding-top: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .services-list-section {
+            padding: 4rem 0 8rem;
+        }
+
+        .service-detail-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 6rem;
+        }
+
+        .service-detail-card:nth-child(even) {
+            direction: rtl;
+        }
+
+        .service-detail-card:nth-child(even)>* {
+            direction: ltr;
+            /* Reset text direction for content */
+        }
+
+        .service-detail-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-detail-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .service-detail-list {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .service-detail-list li {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: #fff;
+        }
+
+        .service-detail-list i {
+            color: var(--primary);
+        }
+
+        .service-visual {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+            border: 1px solid var(--glass-border);
+        }
+
+        .service-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .service-visual::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.2) 0%, rgba(157, 80, 187, 0.2) 100%);
+            pointer-events: none;
+        }
+
+        @media (max-width: 992px) {
+            .service-detail-card {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .service-detail-card:nth-child(even) {
+                direction: ltr;
+            }
+
+            .service-detail-content h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Dynamic Background -->
+    <div class="bg-abstract">
+        <div class="cursor-glow" id="cursorGlow"></div>
+        <div class="glow blob-1"></div>
+        <div class="glow blob-2"></div>
+        <div class="glow blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 20 L20 80 M80 20 L80 80 M20 50 L80 50" stroke="url(#paint0_linear)" stroke-width="12"
+                        stroke-linecap="round" />
+                    <circle cx="20" cy="20" r="10" fill="#00D2FF" />
+                    <circle cx="80" cy="80" r="10" fill="#3A7BD5" />
+                    <circle cx="50" cy="50" r="8" fill="#FFF" />
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="20" y1="20" x2="80" y2="80"
+                            gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#00D2FF" />
+                            <stop offset="1" stop-color="#3A7BD5" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">HighTech</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="services.html" style="color: var(--primary);">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="index.html#estimator">Cost Estimator</a></li>
+                <li><a href="index.html#reviews">Reviews</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+            </ul>
+            <a href="booking.html" class="btn btn-primary nav-cta">Get Started</a>
+
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services Hero Section -->
+    <header class="services-page-hero">
+        <div class="container center-aligned">
+            <h1 class="reveal">
+                Our Services <span class="text-gradient">Include</span>
+            </h1>
+            <p class="reveal up" style="text-align: center; max-width: 600px; font-size: 1.2rem;">
+                Explore our comprehensive suite of intelligent solutions engineered to digitize, automate, and scale
+                your enterprise.
+            </p>
+        </div>
+    </header>
+
+    <!-- Services Detail List Section -->
+    <section class="services-list-section">
+        <div class="container">
+
+            <!-- Service 1 -->
+            <div class="service-detail-card reveal up">
+                <div class="service-detail-content">
+                    <h2><i class="fas fa-robot" style="color: var(--primary); margin-right: 15px;"></i> AI Agents</h2>
+                    <p>Deploy intelligent, autonomous agents capable of handling complex reasoning, customer support,
+                        and continuous data analysis entirely on their own, 24/7.</p>
+                    <ul class="service-detail-list">
+                        <li><i class="fas fa-check-circle"></i> Natural Language Processing</li>
+                        <li><i class="fas fa-check-circle"></i> Autonomous Workflows</li>
+                        <li><i class="fas fa-check-circle"></i> Sentiment Analysis & Reporting</li>
+                    </ul>
+                    <a href="index.html#estimator" class="btn btn-primary">Get a Quote <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-visual">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800&h=600"
+                        alt="AI Brain Concept">
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-detail-card reveal up">
+                <div class="service-detail-content">
+                    <h2><i class="fas fa-cogs" style="color: var(--accent-purple); margin-right: 15px;"></i> Automation
+                        Systems</h2>
+                    <p>Streamline your company's deepest workflows. We build bespoke automation pipelines that eliminate
+                        repetitive tasks, reduce human error, and massively cut operational costs.</p>
+                    <ul class="service-detail-list">
+                        <li><i class="fas fa-check-circle"></i> Cross-platform API Integrations</li>
+                        <li><i class="fas fa-check-circle"></i> Automated Data Pipeline Construction</li>
+                        <li><i class="fas fa-check-circle"></i> CI/CD Pipeline Automation</li>
+                    </ul>
+                    <a href="index.html#estimator" class="btn btn-primary">Get a Quote <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-visual">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800&h=600"
+                        alt="Technology motherboard">
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-detail-card reveal up">
+                <div class="service-detail-content">
+                    <h2><i class="fas fa-network-wired" style="color: #00F2FE; margin-right: 15px;"></i> Management
+                        Systems</h2>
+                    <p>Take complete control over your enterprise operations. Custom CRM, ERP, and internal management
+                        tools integrated flawlessly to give you a birds-eye view.</p>
+                    <ul class="service-detail-list">
+                        <li><i class="fas fa-check-circle"></i> Centralized Team Dashboards</li>
+                        <li><i class="fas fa-check-circle"></i> Customized Reporting Metrics</li>
+                        <li><i class="fas fa-check-circle"></i> Secure Cloud Architecture</li>
+                    </ul>
+                    <a href="index.html#estimator" class="btn btn-primary">Get a Quote <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-visual">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800&h=600"
+                        alt="Business Dashboard">
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-detail-card reveal up">
+                <div class="service-detail-content">
+                    <h2><i class="fas fa-laptop-code" style="color: #FFD700; margin-right: 15px;"></i> Web Development
+                    </h2>
+                    <p>Stunning, highly-responsive, and blazing-fast web applications built completely from scratch
+                        using the absolute modern frameworks for an eye-catching aesthetic edge.</p>
+                    <ul class="service-detail-list">
+                        <li><i class="fas fa-check-circle"></i> Full-Stack React/Next.js/Node</li>
+                        <li><i class="fas fa-check-circle"></i> Highly Performant UI/UX</li>
+                        <li><i class="fas fa-check-circle"></i> Bulletproof Security Practices</li>
+                    </ul>
+                    <a href="index.html#estimator" class="btn btn-primary">Get a Quote <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-visual">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800&h=600"
+                        alt="Web Code on screen">
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="service-detail-card reveal up">
+                <div class="service-detail-content">
+                    <h2><i class="fas fa-mobile-alt" style="color: var(--primary); margin-right: 15px;"></i> App
+                        Development</h2>
+                    <p>High-end native and cross-platform mobile experiences that capture engagement and put your
+                        premium products directly into the hands of your users.</p>
+                    <ul class="service-detail-list">
+                        <li><i class="fas fa-check-circle"></i> iOS & Android Native Applications</li>
+                        <li><i class="fas fa-check-circle"></i> Cross-Platform React Native Dev</li>
+                        <li><i class="fas fa-check-circle"></i> Flawless App Store Submissions</li>
+                    </ul>
+                    <a href="index.html#estimator" class="btn btn-primary">Get a Quote <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-visual">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&q=80&w=800&h=600"
+                        alt="Mobile App Development">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <svg width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 20 L20 80 M80 20 L80 80 M20 50 L80 50" stroke="#00D2FF" stroke-width="12"
+                            stroke-linecap="round" />
+                    </svg>
+                    <span class="logo-text">HighTech</span>
+                </div>
+                <p>Pioneering the future of software, AI, and enterprise automation.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="booking.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">AI Agents</a></li>
+                        <li><a href="#">Automation</a></li>
+                        <li><a href="#">Web Dev</a></li>
+                        <li><a href="#">App Dev</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                        <li><a href="legal.html#terms">Terms of Service</a></li>
+                        <li><a href="legal.html#cookies">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HighTech. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
